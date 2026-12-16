@@ -1,0 +1,8 @@
+{
+  "compilets.autoStart": true,
+  "deno.enable": true,
+  "deno.enablePaths": [
+    "./supabase/functions"
+  ],
+  "css.lint.unknownAtRules": "ignore"
+}

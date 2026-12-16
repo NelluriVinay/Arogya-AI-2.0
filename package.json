@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "dev": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build"
+  },
+  "devDependencies": {
+    "supabase": "^2.121.0"
+  }
+}
