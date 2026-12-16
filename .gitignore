@@ -1,6 +1,41 @@
+
+# Dependencies
 node_modules/
+
+# Build output
 dist/
+build/
+
+# Environment secrets
 .env
 .env.*
 !.env.example
-.supabase/
+
+# Supabase local temporary files
+supabase/.temp/
+
+# Credentials and private keys
+*.pem
+*.key
+*.p12
+*.pfx
+service-account*.json
+
+# Logs
+*.log
+npm-debug.log*
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Local databases
+*.db
+*.sqlite
+
+# IDE
+.idea/
+.vscode/*
+!.vscode/extensions.json
